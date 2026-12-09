@@ -1,0 +1,14 @@
+# Firmware images, cabinets, and extracted/disassembled proprietary artifacts
+*.cab
+*.bin
+*.elf
+*.aml
+*.dsl
+*_disasm.txt
+extracted/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*~
